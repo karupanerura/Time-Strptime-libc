@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Time-Strptime-libc/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Time-Strptime-libc/actions)
 # NAME
 
 Time::Strptime::libc - It's new $module
